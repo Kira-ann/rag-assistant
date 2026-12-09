@@ -20,11 +20,11 @@ def evaluate_retrieval(vectorstore, df):
 
 if __name__ == "__main__":
     df = pd.read_csv("eval_filtered.csv")
-    vectorstore = load_vectorstore()
+    vectorstore = load_vectorstore("faiss_index")
 
     hit_rate, mrr = evaluate_retrieval(vectorstore, df)
     print(f"HitRate@3: {hit_rate:.3f}")
-    print(f"MRR: {mrr:.3f}")
+    print(f"MRR@10: {mrr:.3f}")
 
 
 

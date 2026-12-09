@@ -1,5 +1,6 @@
 .venv/
 __pycache__/
 docs/
-faiss_index/
+faiss_index*/
 eval_filtered.csv
+.idea/
