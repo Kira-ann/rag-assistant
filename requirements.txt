@@ -1,0 +1,8 @@
+langchain-community
+langchain-huggingface
+langchain-ollama
+langchain-text-splitters
+faiss-cpu
+datasets
+sentence-transformers
+pandas
